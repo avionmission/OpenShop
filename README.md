@@ -1,3 +1,5 @@
+
+
 # OpenShop - A React Native Template
 
 <img src="https://raw.githubusercontent.com/avionmission/blog/611dc65e1b2063c7b1228f4a9fe9da8f797e1de6/images/2023/bannerforopenshoprepo.png">
@@ -39,7 +41,7 @@ To get started with OpenShop, follow these steps:
 ### Changing the Icon
 Replace the assets/icon.png file with your own icon file. The icon file should be a square image with a transparent background, and should be at least 1024x1024 pixels in size.
 
-1. Open the `app.json file and replace the expo.icon property with the path to your new icon file. For example:
+1. Open the app.json file and replace the expo.icon property with the path to your new icon file. For example:
 ```json
 "expo": {
   "name": "OpenShop",
@@ -48,6 +50,6 @@ Replace the assets/icon.png file with your own icon file. The icon file should b
   ...
 }
 ```
-3. Save the app.json file and run the command expo publish to update your app's icon in the Expo client.
+2. Save the app.json file and run the command expo publish to update your app's icon in the Expo client.
 
 With these steps, you can easily customize the logo and icon of your OpenShop app to match your branding.
